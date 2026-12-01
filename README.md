@@ -26,7 +26,7 @@ All internal links are relative, so the site works under the `/CalExpense-site/`
 ## After the app is approved
 
 - Replace the `href="#"` App Store badge link in the three `index.html` files with the real App Store URL.
-- Contact email is `support@calexpense.app` (carried over from the earlier draft). Confirm that mailbox exists before submitting.
+- Contact email is tayseerdevelops@gmail.com, the same as SupportContact.email in the app. Change the site (9 pages) and the app together.
 
 ## Local preview
 
